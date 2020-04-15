@@ -7,3 +7,10 @@ This is the classic version of the computer game---**Snake Game**. The main obje
 3. Player need to avoid Snake move into obstacles and Snake itself, otherwise, the game will end.
 4. Every time the Snake eat the food, the obstacles will spawned.
 5. Player need to try to get the highest possible score as they can
+
+# Game Screen
+## Gameplay
+![github-game_play](https://github.com/AlanLau43/SnakeGame/blob/master/Snake_Screenshot/GameStart.jpg)
+
+## Game Over
+![github-game_over](https://github.com/AlanLau43/SnakeGame/blob/master/Snake_Screenshot/GameOver.jpg)
