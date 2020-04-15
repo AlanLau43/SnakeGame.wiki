@@ -10,7 +10,7 @@ This is the classic version of the computer game---**Snake Game**. The main obje
 
 # Game Control
 * Arrow Key(UP,DOWN,LEFT,RIGHT) --- Move the Snake
-* Mouse Left Click --- Pause the Game(Resume the game by pressing any key)
+* Mouse Left Click --- Pause the Game (Resume the game by pressing any key)
 
 # Game Screen
 ## Gameplay
