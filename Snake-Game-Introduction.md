@@ -8,6 +8,9 @@ This is the classic version of the computer game---**Snake Game**. The main obje
 4. Every time the Snake eat the food, the obstacles will spawned.
 5. Player need to try to get the highest possible score as they can
 
+# Game Control
+* Arrow Key(UP,DOWN,LEFT,RIGHT) --- Move the Snake
+* Mouse Left Click --- Pause the Game(Resume the game by pressing any key)
 # Game Screen
 ## Gameplay
 ![github-game_play](https://github.com/AlanLau43/SnakeGame/blob/master/Snake_Screenshot/GameStart.jpg)
